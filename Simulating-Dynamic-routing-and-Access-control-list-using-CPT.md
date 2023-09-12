@@ -61,7 +61,7 @@ Setting a Telnet password to control access. (This password will be required whe
 Now all the Systems can take Telnet of that Router
 ![image](https://github.com/ddeepika42/ASSIGNMENT-7/assets/59677495/65dd07a2-4ff5-456d-ac60-0260111b6e19)
 
-Create an ACL rule to block any one network from accessing only the telnet protocol of that router. But all other devices from other networks should be able to take telnet after this rule.
+### Create an ACL rule to block any one network from accessing only the telnet protocol of that router. But all other devices from other networks should be able to take telnet after this rule.
 
 ![image](https://github.com/ddeepika42/ASSIGNMENT-7/assets/59677495/aa7bc629-9970-477d-a354-2ba94e6ba6ef)
 
