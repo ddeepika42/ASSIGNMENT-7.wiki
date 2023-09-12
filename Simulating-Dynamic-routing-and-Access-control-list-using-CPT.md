@@ -65,6 +65,9 @@ Now all the Systems can take Telnet of that Router
 
 ![image](https://github.com/ddeepika42/ASSIGNMENT-7/assets/59677495/aa7bc629-9970-477d-a354-2ba94e6ba6ef)
 
+Now trying from another Router0 to the same router which got blocked : (Now it Works from this Router )
+Now trying from another Router3 to the same router which got blocked : (Now it Works from this Router )
+
 
 
 
